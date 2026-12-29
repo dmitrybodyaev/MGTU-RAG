@@ -1,0 +1,32 @@
+{
+  "release": "owner-local-dot-v12-routed-20261228",
+  "default_profile": "v12",
+  "selection_policy": "Use the existing pinned V12 router; select only source-bound admissible direct paths before the generic model path. No new classifier or route replaces a proven gate.",
+  "sources": {
+    "base": {"admitted_chunks": 8215, "quarantined_chunks": 7, "typed_spans_admitted": 398, "typed_spans_original": 403},
+    "full_expanded": {"scope": "opt_in", "source_ids": 1497, "guarded_total": 55373, "lexical_rankable": 55370, "dense_vectors": 55368, "skipped": 5, "remaining_unprocessed": 0}
+  },
+  "active_routes": [
+    {"group": "exact_typed_table", "engine": "V9 verified_rows + V10 bounded structured evidence", "rule": "exact entity/row/header/revision; direct only if complete evidence and operands"},
+    {"group": "calendar_and_period", "engine": "V9 DPO/guarded deterministic + V10 independently agreed calendar", "rule": "explicit scope/period; distinguish calendar overlap from schedule conflict"},
+    {"group": "group_schedule", "engine": "V11 group canonical exact + header/row proof + additive fallback", "rule": "never replace known group logic with generic expanded evidence"},
+    {"group": "denominator_and_scope", "engine": "V9 separate denominators + V12 Scope V3", "rule": "same entity and document context; full source coverage for scope conclusions"},
+    {"group": "ambiguous_or_competing", "engine": "V10 ambiguity gate / V11 bounded clarify / guarded fallback", "rule": "no guessing on missing dimension, no unsupported aggregate"},
+    {"group": "ordinary_fact_condition_procedure_comparison", "engine": "V12 BM25 + Giga480M Q8 + RRF + exact packed evidence + Qwen 9B", "rule": "strict schema and citation verification; no generation if evidence is not admissible"},
+    {"group": "optional_expanded_ordinary", "engine": "Full-accounted expanded hybrid", "rule": "explicit opt-in; V12 direct/typed/group routes preserved; no automatic replacement by sparse test gain"}
+  ],
+  "off_until_independent_e2e": [
+    "V13 wide arithmetic rollout",
+    "adaptive source-atomic selector",
+    "learned rule retrieval and per-question prompt selection",
+    "BGE reranker",
+    "pointer_bundle",
+    "two_stage_extraction",
+    "answer_verifier_cascade",
+    "dynamic_topk_or_context",
+    "thinking",
+    "weight_training"
+  ],
+  "model": {"temperature": 0, "seed": 42, "num_ctx": 6144, "num_predict": 460, "thinking": false, "offline": true},
+  "release_gate": "Compare actual per-family strict full answer (+ sufficient exact sources) and raw full separately on frozen disjoint evaluation; nonanswer and critical mistakes tracked separately; no training/gold in runtime. Measure p50/p95 including embedding, retrieval, generation and queue."
+}
