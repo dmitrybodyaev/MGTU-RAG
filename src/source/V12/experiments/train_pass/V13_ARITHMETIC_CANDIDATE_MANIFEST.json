@@ -1,0 +1,35 @@
+{
+  "version": "V13-arithmetic-experimental-20261228",
+  "scope": "owner_private_code_only_no_reshare",
+  "status": "off",
+  "active": [
+    "V12_preserve",
+    "r4_exact_typed_arithmetic_only"
+  ],
+  "disabled": [
+    "thinking",
+    "weight_training",
+    "pointer_bundle",
+    "source_core",
+    "broad_lexical",
+    "adaptive_v1",
+    "adaptive_v2",
+    "dynamic_topk",
+    "dynamic_context",
+    "reranker_experiment"
+  ],
+  "files": {
+    "experiments/train_pass/v13_arithmetic_candidate.py": "af4199d8539a4b1ade09f94ce077d9a40d1c13d0e30e40fab30697cbf59514e4",
+    "experiments/train_pass/typed_arithmetic_v13_r4.py": "3b7c2910ed4fceb0edea300d537201ef2ae2c904ddfeb3e953b01fc519f04f9c",
+    "experiments/train_pass/V12_CANDIDATE_MANIFEST.json": "e21da6612b3a72763f4bc38be4398ac5dab44f3b6b390bfbcaad8a5bf38b9125",
+    "experiments/train_pass/v12_local.py": "cb3e1c334274bada758ff6f5c740702c31fc900d2cecefcdf2a8b31ea0bb7fad",
+    "experiments/train_pass/general_intent_v1.py": "6268ba66c17b84685d09143517fc2388ac0b4979e1901a413e96ff0f3db1101e",
+    "experiments/train_pass/general_intent_v3.py": "0f263ee88d23100422250473c03ed09a28fcf10f669624b637c23b1f413b33d2",
+    "experiments/train_pass/denominator_route.py": "9a046fdb8aeb6c704d5996360042ff860f7ae9e356be23124db00fc739aac70a",
+    "V12_LOCAL_CONFIG.json": "28e3346015a078bfe012c8a80257b007b94cc0285a5ae84b54b3b4dbbd690b2f",
+    "V12_CODE_FILE_MANIFEST.json": "1a49819f530283efbabc483849e696a26c2ad499f0e45a212eb51c89be9bff58",
+    "experiments/train_pass/v13_arithmetic_local.py": "6e48de23ee0947711a628e83abc0fbc737dfc12638f783deeb9dcf253f8c61e3",
+    "experiments/train_pass/V13_ARITHMETIC_README_RU.md": "7879c66fcb3b3705cb0e6e893daf5c46917c6e5f84152109f023353c606238ab"
+  },
+  "requires": "latest V12 guard-first code and exact owner data; no model changes; offline frozen packets diagnostic-only"
+}

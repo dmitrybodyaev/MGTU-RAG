@@ -1,0 +1,31 @@
+{
+  "version": "V12-candidate-20261228",
+  "scope": "owner_private_code_only_no_reshare",
+  "active": [
+    "V11_exact_and_group_preserved",
+    "scope_v3_verified_direct_only"
+  ],
+  "disabled": [
+    "broad_lexical",
+    "adaptive_v1",
+    "adaptive_v2",
+    "pointer_bundle",
+    "thinking",
+    "weight_training",
+    "broad_group_replacement",
+    "scope_v1",
+    "scope_v2"
+  ],
+  "files": {
+    "experiments/train_pass/v12_candidate.py": "747224a7e3c7c9d76d1d083e52fbe26a5b3c18ad84491757bdf3ea405a79a8b4",
+    "experiments/train_pass/V11_CANDIDATE_MANIFEST.json": "9694aeb89477a262fd73cd77f69cf3b91804dba309188dac40ab6db0ce40ef34",
+    "experiments/train_pass/EVIDENCE_SCOPE_V3_MANIFEST.json": "acddecef1b4c3713b3fa99d03a996874ea8f368badb2be1e99fd2a44b670fe70",
+    "experiments/train_pass/evidence_scope_guard_v1.py": "60117c469b8f0c02410b23610f6e8ae0c127ff7588418271fef24cae01e20188",
+    "experiments/train_pass/evidence_scope_guard_v2.py": "473e61d1f39f8f3492d81cb4657083463f3f2de2504155d0df02a77f34564036",
+    "experiments/train_pass/evidence_scope_guard_v3.py": "900800cc27f024301dd185cc27baa00850a3cb32d8564baf3d4141cccbf63e78"
+  },
+  "strict_model_schema": "f41d838f568bed8b34ef6b58dd5efb423784311a859d34e57b93237c823321ad",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "notes": "Separate V12 experimental candidate, V11/V10/V9 verified independently; full-source coverage required for Scope V3, explicit snapshot date, no new model prompt changes at composition seam.",
+  "revision": "r2_after_scope_composition_check"
+}

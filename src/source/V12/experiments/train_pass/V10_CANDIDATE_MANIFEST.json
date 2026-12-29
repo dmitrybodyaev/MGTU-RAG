@@ -1,0 +1,33 @@
+{
+  "version": "V10-candidate-20261228",
+  "scope": "owner_private_code_only_no_reshare",
+  "active": [
+    "V9_preserve",
+    "ambiguity_direct",
+    "calendar_direct",
+    "G3_structured_evidence_only"
+  ],
+  "disabled": [
+    "broad_lexical",
+    "adaptive_v1",
+    "adaptive_v2",
+    "pointer_bundle",
+    "thinking",
+    "weight_training"
+  ],
+  "files": {
+    "experiments/train_pass/v10_candidate.py": "e0c42bad044c4d01fecff1f0da3054647322c3709fda3f12d0551318e941976f",
+    "experiments/train_pass/V9_CANDIDATE_MANIFEST.json": "b184fd664fdfb7853cae1e5cd6ee0f30021967c0e821cec9366e24fd206ced91",
+    "experiments/train_pass/general_intent_v1.py": "6268ba66c17b84685d09143517fc2388ac0b4979e1901a413e96ff0f3db1101e",
+    "experiments/train_pass/general_intent_v3.py": "0f263ee88d23100422250473c03ed09a28fcf10f669624b637c23b1f413b33d2",
+    "experiments/ambiguity_gate/gate.py": "07075680af42aed353c3943b51fdfde5a46d215060001bca75d77cdecc5674a3",
+    "experiments/ambiguity_gate/calendar_direct.py": "df4442e2d8b80d9ca50391e2df4dbfe3dee13e9d41fae20440cb0bb73647965a",
+    "experiments/ambiguity_gate/dispatcher.py": "4407d22082f5ff57ecf7977258a6e456c5d95695cab30e08ef2d1e5f1e484875",
+    "experiments/ambiguity_gate/manifest.owner.json": "0862f9d43d54bbb030203d8e0d0cc535b84d75a0e969e19cda5bee8ddbcf6ee0",
+    "experiments/train_pass/test_v10_candidate.py": "1e6246701384cc097eb0ae98b0e6a7836c97c3d3dd3395e2715e78c444552c01",
+    "experiments/train_pass/V10_CANDIDATE_README_RU.md": "5a697be39fafc31fb735c6a9ee773c4f6f174466c186c29ab7fa46e95419deac"
+  },
+  "strict_model_schema": "f41d838f568bed8b34ef6b58dd5efb423784311a859d34e57b93237c823321ad",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "notes": "Separate experimental candidate; V9 remains default. No runtime gold, no new prompt, only exact direct or evidence-only. V9 verifies its pinned baseline dependencies separately."
+}

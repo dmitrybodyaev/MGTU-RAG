@@ -1,0 +1,47 @@
+{
+  "version": "V9-candidate-20261228",
+  "scope": "owner_private_code_only_no_reshare",
+  "component_sha256": {
+    "experiments/train_pass/v9_candidate.py": "10b2c3e057dbe1561338273b6d6141eae2a9e7997846ebcaf48363cd43f2bc9d",
+    "experiments/train_pass/credential_guard.py": "b6bfb800cbc2ee2b6a36ed1083a7096f4f337057d007d777f98867261913cb29",
+    "experiments/train_pass/guarded_deterministic.py": "b9a4fcecddbd57fd52f2977cb30ace9cbc6f729e8fb38aa3f8aa288d9e2cb40b",
+    "experiments/train_pass/dpo_calendar_route.py": "8a0248ba463eaed926d3ef3c99336f9cbad84dd3597cb8276d4d72925e5a1889",
+    "experiments/train_pass/denominator_route.py": "9a046fdb8aeb6c704d5996360042ff860f7ae9e356be23124db00fc739aac70a",
+    "experiments/train_pass/guarded_local_delta.py": "25739c8dd4a551d2c450f6d5dc3782bdc9727eb13672033bedf4ab709b94bc69",
+    "experiments/team_train44/typed_route.py": "321dd3b95971a8688b875ce47d3ccbe84028ae6530ef76be6e96d352e457ee4d",
+    "experiments/group_normalization/lexical_augment.py": "af60e792a7168a0a1834620880d117f391a14c88db46e7ac691fd46581d2f622",
+    "experiments/group_normalization/v7_group_adapter.py": "e339e27863bf98bbc6afc53a42a7eac301e148f80d101a4fbd1d728419b84859",
+    "experiments/train_pass/test_v9_candidate.py": "cd635547ad4f275b080226a3a21176bbe0f0d53b78314a30f4140b6a4af8769a"
+  },
+  "active": [
+    "credential_guard",
+    "guarded_deterministic",
+    "typed_archive",
+    "exact_group",
+    "fixed_v8_fallback"
+  ],
+  "disabled": [
+    "broad_lexical",
+    "adaptive_v1",
+    "adaptive_v2",
+    "thinking",
+    "weight_training"
+  ],
+  "production_replace": false,
+  "qwen": {
+    "model": "Qwen3.5-9B-Q4_K_M.gguf",
+    "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "system_sha256": "79397339969fba5a05307b72e983cb91d2111eddb4eb34d1c78293c859c167cb",
+    "schema_sha256": "f41d838f568bed8b34ef6b58dd5efb423784311a859d34e57b93237c823321ad",
+    "ctx": 6144,
+    "max_tokens": 460,
+    "seed": 42,
+    "thinking": false
+  },
+  "owner_assets": {
+    "corpus_zip_sha256": "af604e1569a23729e869652dc3746e75bad8767d6b914dab9e5a0c874f60d114",
+    "approved_rows": 8222,
+    "typed_approved_spans": 403,
+    "group_sidecar_sha256": "7af94d2b1277f979e91fcdec45e34a2dbfa8bf005458744ca2d3fe00ed052e70"
+  }
+}

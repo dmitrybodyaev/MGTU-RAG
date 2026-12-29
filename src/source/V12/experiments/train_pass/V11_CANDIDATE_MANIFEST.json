@@ -1,0 +1,36 @@
+{
+  "version": "V11-candidate-20261228",
+  "scope": "owner_private_code_only_no_reshare",
+  "active": [
+    "V10_non_group_preserved",
+    "group_canonical_exact",
+    "GIA_header_row_direct",
+    "group_additive_only"
+  ],
+  "disabled": [
+    "broad_lexical",
+    "adaptive_v1",
+    "adaptive_v2",
+    "pointer_bundle",
+    "thinking",
+    "weight_training",
+    "evidence_sufficiency",
+    "broad_group_replacement"
+  ],
+  "group_budget": {
+    "blocks": 4,
+    "chars": 5500
+  },
+  "files": {
+    "experiments/train_pass/v11_candidate.py": "e0dc58010d349cf8f1433a6ef9db6ef6eeed33841edf8bc570c9eafa2b3577df",
+    "experiments/train_pass/V10_CANDIDATE_MANIFEST.json": "899174f710a1b88883b286f9eb18c524a7713d9dbe6ac4e0570920650098310f",
+    "experiments/group_schedule/group_schedule.py": "e122c0e3b30a8ee08f7aa13e87f37d0ae89cd35013aec83801396b494e8692ca",
+    "experiments/group_schedule/direct_renderer.py": "56405a0cca751ce0a36f7089f9789b38678e46933690a1f1961c8c6df5c0a6d3",
+    "experiments/group_schedule/direct_manifest.owner.json": "f3949789383678b7055be4eecbc2ff6336838f2fe977f677d1cc8f7dc3161a15",
+    "experiments/train_pass/test_v11_candidate.py": "88a2cf365a1f5aacb3b190d4059c771869eb548992470ba931653bbddcd28452",
+    "experiments/train_pass/V11_CANDIDATE_README_RU.md": "99bca8f135ae1cf16b1d15248738dcc6527232ec6f11c068ec2f85c58f656e03"
+  },
+  "strict_model_schema": "f41d838f568bed8b34ef6b58dd5efb423784311a859d34e57b93237c823321ad",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "notes": "V11 experimental, no activation; V10/V9 frozen and verified; no runtime gold or adaptive evidence sufficiency."
+}

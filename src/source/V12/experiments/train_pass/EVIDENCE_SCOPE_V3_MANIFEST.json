@@ -1,0 +1,18 @@
+{
+  "version": "scope-guard-v3-20261228-experimental",
+  "status": "off",
+  "scope": "owner_private_code_only_no_reshare",
+  "component_sha256": {
+    "experiments/train_pass/evidence_scope_guard_v1.py": "60117c469b8f0c02410b23610f6e8ae0c127ff7588418271fef24cae01e20188",
+    "experiments/train_pass/evidence_scope_guard_v2.py": "473e61d1f39f8f3492d81cb4657083463f3f2de2504155d0df02a77f34564036",
+    "experiments/train_pass/evidence_scope_guard_v3.py": "900800cc27f024301dd185cc27baa00850a3cb32d8564baf3d4141cccbf63e78",
+    "experiments/train_pass/EVIDENCE_SCOPE_V3_README_RU.md": "d4f622e433b4f8ca3d718ecfc45176635b1686b91e3bc5323537c420ea97bc95"
+  },
+  "requires": {
+    "V9_CANDIDATE_MANIFEST.json": "b184fd664fdfb7853cae1e5cd6ee0f30021967c0e821cec9366e24fd206ced91"
+  },
+  "no_qwen": true,
+  "no_training": true,
+  "no_gold_runtime": true,
+  "source_policy": "complete audited source, exact original proof, no reserved source scope expansion; missing/competing route preserves old"
+}
